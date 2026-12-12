@@ -1,0 +1,1 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"><item android:id="@+id/ctxEdit" android:title="@string/edit"/><item android:id="@+id/ctxDelete" android:title="@string/delete"/></menu>

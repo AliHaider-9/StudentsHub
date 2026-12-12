@@ -1,0 +1,1 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"><item android:id="@+id/optAdd" android:title="@string/add_course"/><item android:id="@+id/optAbout" android:title="@string/about"/><item android:id="@+id/optLogout" android:title="@string/logout"/></menu>
